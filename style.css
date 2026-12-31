@@ -1,0 +1,103 @@
+* {
+  --dark-bg: #1f2937;
+  --text-primary: #f9faf8;
+  --text-secondary: #e5e7eb;
+  --accent: #3882f6;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Roboto, Arial, Helvetica, sans-serif;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: var(--dark-bg);
+  display: flex;
+  align-content: center;
+  justify-content: space-around;
+}
+
+nav > ol {
+  display: flex;
+  gap: 20px;
+}
+
+.header-logo {
+  color: var(--text-primary);
+  font-size: 24px;
+  font-weight: 600;
+  padding: 0;
+  margin: auto 0 auto 0;
+}
+
+.nav-link {
+  color: var(--text-secondary);
+}
+
+a {
+  text-decoration: none;
+}
+
+ol {
+  list-style: none;
+}
+
+.hero {
+  padding: 0;
+  margin: 0;
+  background-color: var(--dark-bg);
+}
+
+h1 {
+  font-size: 48px;
+  color: var(--text-primary);
+  font-weight: 900;
+  margin: 0;
+}
+
+.hero-text-container > p {
+  color: var(--text-secondary);
+}
+
+.hero-text-container > button {
+  background-color: var(--accent);
+}
+
+.information > h2 {
+  font-size: 36px;
+  font-weight: 900;
+  color: var(--dark-bg);
+}
+
+.info-card > p {
+  color: var(--text-secondary);
+}
+
+.testimonial {
+  background-color: var(--text-secondary);
+}
+
+.call-to-action {
+  background-color: var(--accent);
+}
+
+footer {
+  background-color: var(--dark-bg);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+footer > p {
+  color: var(--text-secondary);
+}
