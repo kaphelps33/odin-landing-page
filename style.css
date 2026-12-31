@@ -18,6 +18,8 @@ main {
   flex: 1;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  height: fit-content;
 }
 
 header {
@@ -56,6 +58,10 @@ ol {
   padding: 0;
   margin: 0;
   background-color: var(--dark-bg);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 8rem 13rem 8rem 13rem;
 }
 
 h1 {
@@ -67,10 +73,34 @@ h1 {
 
 .hero-text-container > p {
   color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  width: 50%;
 }
 
 .hero-text-container > button {
-  background-color: var(--accent);
+  background: var(--accent);
+  color: var(--text-primary);
+  padding: 0.5rem 2rem;
+  border: 0;
+  border-radius: 10px;
+}
+
+.hero-img-container {
+  height: 300px;
+  width: 500px;
+  background-color: gray;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.information {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1rem;
+  padding-bottom: 5rem;
 }
 
 .information > h2 {
@@ -79,16 +109,77 @@ h1 {
   color: var(--dark-bg);
 }
 
+.info-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  flex: 1;
+  width: 300px;
+  text-align: center;
+}
+
 .info-card > p {
-  color: var(--text-secondary);
+  color: var(--dark-bg);
+  padding: 0;
+  margin: 0;
+}
+
+.box {
+  border: var(--accent) solid 5px;
+  border-radius: 1rem;
+  width: 150px;
+  height: 150px;
 }
 
 .testimonial {
   background-color: var(--text-secondary);
+  padding: 8rem 18rem 8rem 18rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+
+.testimonial > p {
+  font-size: 36px;
+  color: var(--dark-bg);
+  font-weight: 300;
+  font-style: italic;
 }
 
 .call-to-action {
+  margin: 5rem;
+  padding: 2rem;
+  border-radius: 1rem;
   background-color: var(--accent);
+  color: var(--text-primary);
+  width: 60%;
+}
+
+.cta-main {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.cta-main > button {
+  background-color: var(--accent);
+  color: var(--text-primary);
+  border: var(--text-primary) solid 2px;
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+}
+
+button:hover {
+  cursor: pointer;
 }
 
 footer {
